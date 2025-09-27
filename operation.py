@@ -1,0 +1,12 @@
+a=int(input("Enter a="))
+b=int(input("Enter b="))
+print("c=",a+b)
+print("d=",a-b)
+print("f=",a*b)
+print("g=",a/b)
+print("h=",a%b)
+print("j=",a%100)
+print("k=",b%10)
+print("l=",a//b)
+print("v=",a**b)
+
